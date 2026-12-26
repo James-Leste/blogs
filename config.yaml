@@ -156,15 +156,11 @@ params:
   #       url: tags
 
   homeInfoParams:
-    Title: "Ziqi's Random Thoughts"
+    Title: "Ziqi Wang(James)"
     Content: >
       Welcome to Ziqi's blogs.
 
-      - I share knowledge distilled from my secondary brain.
-
-      - I post life stories.
-
-      - I complain.
+      I build things and share stories about them.
 
   socialIcons:
     - name: github
