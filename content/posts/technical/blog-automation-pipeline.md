@@ -4,11 +4,11 @@ draft = false
 title = 'How This Blog Site is Automated?'
 +++
 
-## Overview
-
 I have always been syncing my personal notes to a private GitHub remote
 repository. Lately, I felt like publishing/distilling some of them as public
 blog posts.
+
+## Requirements
 
 **I wish the architecture of the blog site to be**
 - git-based

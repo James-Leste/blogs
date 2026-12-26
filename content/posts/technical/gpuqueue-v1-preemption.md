@@ -4,8 +4,6 @@ draft = false
 title = 'gpuqueue v1: Building the Preemption Algorithm'
 +++
 
-# gpuqueue v1: Building the Preemption Algorithm
-
 [gpuqueue](https://github.com/James-Leste/gpuqueue) is a Kubernetes operator
 that queues GPU batch jobs and starts them strategically.
 
