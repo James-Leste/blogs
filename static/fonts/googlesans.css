@@ -1,0 +1,10 @@
+@import url('https://fonts.googleapis.com/css2?family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&display=swap');
+
+body, html, p, li {
+    font-family: 'Google Sans', serif !important;
+}
+
+/* Apply Noto Serif to all headings */
+h1, h2, h3, h4, h5, h6 {
+    font-family: 'Google Sans', serif !important;
+}
